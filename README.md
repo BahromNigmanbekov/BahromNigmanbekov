@@ -1,54 +1,86 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm bahromnigmanbekov</h1>
+<h1 align="center">Hi 👋 I'm Bahrom Nigmanbekov</h1>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Full-stack+Developer;Python+%7C+JavaScript+%7C+Java;Telegram+Mini+App+Builder;Always+learning+something+new" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=bahromnigmanbekov&label=Profile+views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Tashkent-Uzbekistan-1eb53a?style=flat&logo=googlemaps&logoColor=white" alt="Location" />
+</p>
+
+---
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
 
-## 📊 GitHub Stats & Trophies
+- 💻 I build web and backend applications, currently working on **Telegram Mini App** projects
+- 🌱 Currently learning: **TypeScript, Docker, CI/CD**
+- 🌐 I speak three languages: **Uzbek · Russian · English**
+- 🤝 Open to collaborating on interesting projects
+- 📫 Reach me through the links below
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=py,java,js,ts&perline=8" alt="Languages" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap&perline=8" alt="Frontend" />
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express&perline=8" alt="Backend" />
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite&perline=8" alt="Databases" />
+
+**DevOps & Cloud**
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins&perline=8" alt="DevOps" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&perline=8" alt="Tools" />
+
+---
+
+## 📊 GitHub Stats
+
 <p align="center">
-  <!-- <img src="https://www.gitskins.com/api/section/stats?username=jyotirmay-ai&theme=github-dark&mode=dark" alt="jyotirmay-ai's GitHub Stats" width="49%" /> -->
-  <img src="https://streak-stats.demolab.com/?user=jyotirmay-ai&theme=nightowl&hide_border=true&cache_seconds=86400" alt="jyotirmay-ai's GitHub Streak"  />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=bahromnigmanbekov&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bahromnigmanbekov&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
 </p>
 
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=jyotirmay-ai&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=jyotirmay-ai&theme=github-dark&mode=dark" alt="bahromnigmanbekov's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=jyotirmay-ai&theme=github-dark&mode=dark" alt="jyotirmay-ai's Activity Graph" />
+  <img src="https://streak-stats.demolab.com/?user=bahromnigmanbekov&theme=github-dark&hide_border=true" alt="GitHub Streak" />
 </p>
 
-## 🛠️ Languages & Tools
+---
 
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
+## 🚀 Featured Projects
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+| Project | Description | Tech |
+|---------|-------------|------|
+| [**TaklifNoma**](https://github.com/bahromnigmanbekov) | Telegram Mini App for invitations and reminders | Node.js, grammY, PostgreSQL, Redis |
+| [**Project Name**](https://github.com/bahromnigmanbekov) | Short description | Technologies |
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+> 💡 Replace the links with your own repository URLs.
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
+---
 
 ## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/jyotirmay-biswas" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Jyotirmay%20Biswas" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
+<p align="center">
+  <a href="https://t.me/YOUR_TELEGRAM"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>bahromnigmanbekov</sub></p>
-
-<p align="center"><sub>bahromnigmanbekov · <a href="https://www.gitskins.com/readme-generator?template=community-preview">Bahrom Nigmanbekov</a> template by <a href="https://www.gitskins.com/creators/BahromNigmanbekov">@BahromNigmanbekov</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center">⭐ If you like my projects, leave a star!</p>
